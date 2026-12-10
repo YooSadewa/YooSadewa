@@ -7,22 +7,7 @@
  <img src="https://komarev.com/ghpvc/?username=YooSadewa&label=Profile%20views&color=0e75b6&style=flat" alt="thio" /> 
 </p>
 
-<div align="center" style="display: flex; justify-content: center; align-items: center; gap: 15px;">
-  <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="icon" width="50" height="50"/>
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="50" height="50"/>
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="50" height="50"/>
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="50" height="50"/>
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="50" height="50"/>
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="50" height="50"/>
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="icon" width="50" height="50"/>
-  <img src="https://techstack-generator.vercel.app/graphql-icon.svg" alt="GraphQL" width="50" height="50"/>
-</div>
-
 <br>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,css,html,git,figma,materialui,npm,postgres" />
-</p>
 
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 <br><br>
