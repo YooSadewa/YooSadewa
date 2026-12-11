@@ -50,6 +50,7 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=mysql,postgres" />
   </a>
+  <img src="./assets/sqlserver.svg" width="48" height="48" alt="SQL Server" />
 </p>
 
 - Tools & Others
